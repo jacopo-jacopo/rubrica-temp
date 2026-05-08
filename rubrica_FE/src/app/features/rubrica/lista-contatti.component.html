@@ -1,0 +1,26 @@
+<section class="letter-index">
+  <a href="#" (click)="selezionaLettera($event, '')">*</a>
+  <span *ngFor="let l of iniziali()">
+    <a href="#" (click)="selezionaLettera($event, l)">{{ l }}</a>
+  </span>
+</section>
+
+<a routerLink="/rubrica/nuovo" class="add-button">Aggiungi contatto</a>
+<br/><br/>
+<section class="contact-list">
+  <article *ngFor="let c of filtra(lettera)">
+    <a (click)="elimina(c.contactId)" id="trashcan">
+      <img src="/assets/images/trashcan.png" width="22" height="22" alt="Elimina" />
+    </a>
+    <a [routerLink]="['/rubrica/modifica', c.contactId]">{{ c.firstname }} {{ c.surname }}</a>
+    <br />
+    <span class="phone">{{ c.phone }}<br /></span>
+    <span class="email">{{ c.email }}<br /></span>
+    <address>
+      {{c.address}}<br />
+      {{c.city}}<br />
+    </address>
+  </article>
+
+
+</section>

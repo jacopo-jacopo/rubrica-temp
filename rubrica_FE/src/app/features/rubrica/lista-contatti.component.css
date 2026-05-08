@@ -1,0 +1,91 @@
+.letter-index {
+  margin: 1rem 0;
+  padding: 0.5rem;
+  background-color: #fff4ec;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.letter-index span {
+  margin-right: 0.5rem;
+}
+
+.letter-index a {
+  color: #d13f00;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.letter-index a:hover {
+  background-color: #d13f00;
+  color: white;
+  border-color: #d13f00;
+}
+
+article {
+  float: left;
+  width: 250px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 10px;
+  border-color: #a3271f;
+  padding: 10px 8px 10px 20px;
+  margin: 0 18px 16px 0;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  box-shadow: 0 3px 2px #777;
+}
+
+article a {
+  color: #a3271f;
+}
+
+#trashcan {
+  float:right;
+}
+
+.phone {
+  font-size: 0.9em;
+  color: #a3271f
+}
+
+.email {
+  font-size: 0.8em;
+  color: #a3271f
+}
+
+address {
+  font-size: 0.8em;
+  font-style: italic;
+  color: black;
+}
+
+button {
+  margin-left: 0.5rem;
+  background-color: #d13f00;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #a32900;
+}
+
+.add-button {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #005a8d;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.add-button:hover {
+  background-color: #003f63;
+}

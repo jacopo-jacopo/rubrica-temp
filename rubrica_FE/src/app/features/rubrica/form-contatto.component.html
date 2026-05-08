@@ -1,0 +1,42 @@
+<section class="contact-form">
+  <h2>{{ modifica ? 'Modifica Contatto' : 'Nuovo Contatto' }}</h2>
+
+  <form #form="ngForm" (ngSubmit)="salva()">
+    <label>Nome:
+      <input name="firstname" [(ngModel)]="contact.firstname" required />
+    </label>
+
+    <label>Cognome:
+      <input name="surname" [(ngModel)]="contact.surname" required />
+    </label>
+
+    <label>Email:
+      <input name="email" [(ngModel)]="contact.email" type="email" />
+    </label>
+
+    <label>Telefono:
+      <input name="phone" [(ngModel)]="contact.phone" />
+    </label>
+
+    <label>Indirizzo:
+      <input name="address" [(ngModel)]="contact.address" />
+    </label>
+
+    <label>Città:
+      <input name="city" [(ngModel)]="contact.city" />
+    </label>
+
+    <label>Sesso:
+      <select name="sex" [(ngModel)]="contact.sex">
+        <option value="M">Maschio</option>
+        <option value="F">Femmina</option>
+      </select>
+    </label>
+
+    <button type="submit" [disabled]="form.invalid">
+      {{ modifica ? 'Salva Modifiche' : 'Aggiungi Contatto' }}
+    </button>
+    <button type="button" (click)="annulla()" class="cancel-link">Annulla</button>
+  </form>
+
+</section>

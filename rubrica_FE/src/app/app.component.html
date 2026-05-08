@@ -1,0 +1,38 @@
+<header class="clearfix">
+  <h1>Rubrica</h1>
+  <nav class="clearfix">
+    <a routerLink="/home">Home</a>
+    <a *ngIf="loggedUser" routerLink="/rubrica">Rubrica</a>
+    <a *ngIf="loggedUser" href="#" (click)="logout()">Logout</a>
+  </nav>
+  <section class="login" *ngIf="!loggedUser; else benvenuto">
+    <form (ngSubmit)="login()" #form="ngForm">
+      <label>Username:</label>
+      <input type="text" name="username" [(ngModel)]="username" required />
+      <label>Password:</label>
+      <input type="password" name="password" [(ngModel)]="password" required />
+      <button type="submit" [disabled]="form.invalid">Ok</button>
+    </form>
+    <p class="errore" *ngIf="errore">{{ errore }}</p>
+  </section>
+</header>
+
+<ng-template #benvenuto>
+  <section class="login">
+    <span>Benvenuto {{ loggedUser?.firstname }} {{ loggedUser?.surname }}</span>
+  </section>
+</ng-template>
+
+<main class="clearfix">
+  <router-outlet />
+</main>
+
+<footer class="clearfix">
+  <section id="privacy">
+    Mario Zambrini &copy; 2025
+    <a class="link" href="http://www.unife.it/">Università degli Studi di Ferrara</a><br />
+    <a class="link" href="http://www.unife.it/ing/informazione/sistemi-web">Ingegneria dei Sistemi Web</a>
+  </section>
+</footer>
+
+
